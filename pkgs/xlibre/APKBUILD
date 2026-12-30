@@ -9,7 +9,7 @@ case "$pmosbuild" in
             pkgname="xlibre-xserver"
             ;;
 esac
-pkgver="25.2.3"
+pkgver="25.2.4"
 pkgrel=0
 case "$pmosbuild" in
         true)
@@ -355,5 +355,5 @@ dev() {
 }
 
 sha512sums="
-189e9ce44ba11154511c89a40b63378821a19d2c05aeb29b3427fbf726ce6bb2c4ae5819550bb7d12e908d60cb8187c7657677f73c091ca08f2ed33b3380e9a2  xlibre-xserver-25.2.3.tar.gz
+ab56f6a177bc0b793983da9cfea14e78a00ccdb39b9104d6f7db913b9862c44ca4cb23a9b24de9e2afc1525fea42a05893e41ce9329e71fb81f066ef8d8db7c1  xlibre-xserver-25.2.4.tar.gz
 "
